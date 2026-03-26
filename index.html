@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Totally Legit Crypto News — satirical headlines from the blockchain multiverse."
+    />
+    <title>Totally Legit Crypto News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <a class="logo" href="index.html">Totally Legit <span>Crypto News</span></a>
+      </div>
+      <div class="header-actions">
+        <span class="badge-live" title="Emotionally volatile">Markets: vibes</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>The signal you didn’t know you were ignoring</h1>
+        <p>
+          Breaking stories from the intersection of decentralization, delusion, and really good
+          marketing. Filter by topic or scroll for enlightenment.
+        </p>
+      </section>
+
+      <p
+        id="article-count"
+        style="text-align: center; color: var(--text-muted); margin-bottom: 1rem; font-size: 0.9rem"
+      >
+        Loading…
+      </p>
+      <div class="filters" id="filters"></div>
+      <div class="article-grid" id="article-grid" aria-live="polite"></div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="y"></span> Totally Legit Crypto News · Static site · GitHub Pages ready</p>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

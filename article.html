@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Article — Totally Legit Crypto News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="article-page">
+    <header class="site-header">
+      <div>
+        <a class="logo" href="index.html">Totally Legit <span>Crypto News</span></a>
+      </div>
+    </header>
+
+    <main id="article-root">
+      <p style="text-align: center; padding: 3rem; color: var(--text-muted)">Loading…</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="y"></span> Totally Legit Crypto News</p>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/article.js"></script>
+  </body>
+</html>
